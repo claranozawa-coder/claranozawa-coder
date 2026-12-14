@@ -26,7 +26,6 @@
 
     <text x="84" y="226" font-size="122" font-weight="900" letter-spacing="-3" fill="#f8fafc">MARIA CLARA</text>
     <text x="84" y="348" font-size="122" font-weight="900" letter-spacing="-3" fill="none" stroke="#e2e8f0" stroke-width="2">NOZAWA</text>
-    <rect x="575" y="292" width="150" height="10" rx="5" fill="#8b5cf6"/>
 
     <circle cx="96" cy="408" r="6" fill="#a78bfa"/>
     <text x="118" y="417" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="25" fill="#cbd5e1">Sistemas de Informação  •  Suporte  •  Cibersegurança</text>
