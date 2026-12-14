@@ -16,8 +16,7 @@ Atualmente trabalho como atendente na **Fibra One**, onde atuo bastante com supo
 ## Projetos em destaque
 
 ### 🌐 [FibraOne](https://github.com/claranozawa-coder/FibraOne)
-Novo site da loja Fibra One, desenvolvido com HTML, CSS e JavaScript.
-Acesse em [www.fibraone.com.br](https://www.fibraone.com.br).
+Novo site da loja Fibra One, em desenvolvimento com HTML, CSS e JavaScript. Ainda não publicado — o site oficial atual é outro.
 
 ### 🐍 [PLPPythonNozawa20262](https://github.com/claranozawa-coder/PLPPythonNozawa20262)
 Repositório da faculdade para a disciplina de Paradigmas de Linguagens de Programação em Python.
