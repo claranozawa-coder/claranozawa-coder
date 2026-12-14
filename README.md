@@ -1,4 +1,4 @@
-# Olá, eu sou claranozawa 👋
+# Oioii, eu sou claranozawa 👀
 
 Estudante de **Sistemas de Informação** e apaixonada por tecnologia, suporte e cibersegurança.
 
