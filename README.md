@@ -21,6 +21,12 @@ Novo site da loja Fibra One, em desenvolvimento com HTML, CSS e JavaScript. Aind
 ### 🐍 [PLPPythonNozawa20262](https://github.com/claranozawa-coder/PLPPythonNozawa20262)
 Repositório da faculdade para a disciplina de Paradigmas de Linguagens de Programação em Python.
 
+## Certificados
+
+- **Linguagem de Programação Python - Básico** — Escola Virtual Fundação Bradesco · 18h · 2025
+- **Fundamentos de TI: Hardware e Software** — Escola Virtual Fundação Bradesco · 7h · 2025
+- **Microsoft Excel 2016 - Básico** — Escola Virtual Fundação Bradesco · 15h · 2022
+
 ## Vamos nos conectar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-clara-nozawa-1518b3322/)
